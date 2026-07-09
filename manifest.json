@@ -1,0 +1,37 @@
+{
+  "business": "Kinetic Kutz and Stylez Barbershop",
+  "vertical": "barber",
+  "category": "Barbershop",
+  "city": "Norfolk VA",
+  "slug": "kinetic-kutz-and-stylez-barbershop",
+  "art_direction": "Classic barbershop ink + gold; editorial serif display",
+  "theme_key": "ink-gold",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#141210",
+    "paper": "#FAF7F2",
+    "accent": "#D4A017",
+    "secondary": "#8B1E3F"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(757) 470-2242",
+    "address": "702 E Little Creek Rd, Norfolk VA 23518",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
